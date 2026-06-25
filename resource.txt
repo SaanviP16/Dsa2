@@ -1,0 +1,5 @@
+Projector,10,20
+Sound System,20,50
+LED Screen,30,40
+Microphone Set,15,25
+Photography Team,25,35

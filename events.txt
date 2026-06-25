@@ -1,0 +1,7 @@
+100,hackathon,40
+101,AI Workshop,200
+102,Hackathon,300
+103,Coding Contest,150
+104,Tech Fest,500120,DSA hackathon,20
+120,dsa event,90
+209,expo,20
